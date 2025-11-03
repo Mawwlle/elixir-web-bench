@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "benchmark-app-py"
+version = "0.1.0"
+description = ""
+authors = ["teamLEARN <learn@ru>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.13"
+fastapi = {version = "^0.120.4", extras = ["uvicorn"]}
+asyncpg = "^0.30.0"
+uvicorn = "^0.38.0"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

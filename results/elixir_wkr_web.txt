@@ -1,0 +1,29 @@
+Running 30s test @ http://localhost:4000/hello
+  12 threads and 400 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     6.06ms   15.95ms 275.72ms   94.62%
+    Req/Sec     7.94k     4.09k   35.42k    64.89%
+  2371192 requests in 30.10s, 0.95GB read
+  Socket errors: connect 157, read 0, write 0, timeout 0
+Requests/sec:  78776.83
+Transfer/sec:     32.30MB
+
+Running 30s test @ http://localhost:4000/user/1
+  12 threads and 400 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    10.63ms    2.47ms  70.72ms   94.14%
+    Req/Sec     2.26k     1.14k    3.62k    66.90%
+  677227 requests in 30.10s, 361.68MB read
+  Socket errors: connect 157, read 0, write 0, timeout 0
+Requests/sec:  22496.26
+Transfer/sec:     12.01MB
+
+Running 30s test @ http://localhost:4000/aggregation
+  12 threads and 400 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency    34.72ms    9.28ms 120.03ms   87.79%
+    Req/Sec   628.30    328.72     1.30k    48.76%
+  206589 requests in 30.08s, 2.62GB read
+  Socket errors: connect 157, read 0, write 0, timeout 0
+Requests/sec:   6868.86
+Transfer/sec:     89.12MB

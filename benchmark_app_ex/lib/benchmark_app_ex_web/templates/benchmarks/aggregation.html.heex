@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Aggregation Results</title>
+  <style>
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+    th { background-color: #f2f2f2; }
+  </style>
+</head>
+<body>
+  <h1>User Aggregation Results</h1>
+  <table>
+    <thead>
+      <tr>
+        <th>Age Group</th>
+        <th>User Count</th>
+        <th>Avg Name Length</th>
+        <th>Emails</th>
+      </tr>
+    </thead>
+    <tbody>
+      <%= for group <- @aggregation_result do %>
+        <tr>
+          <td><%= group.age_group %></td>
+          <td><%= group.user_count %></td>
+          <td><%= Float.round(group.avg_name_length, 2) %></td>
+          <td>
+            <ul>
+              <%= for email <- group.emails do %>
+                <li><%= email %></li>
+              <% end %>
+            </ul>
+          </td>
+        </tr>
+      <% end %>
+    </tbody>
+  </table>
+</body>
+</html>
