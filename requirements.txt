@@ -1,0 +1,6 @@
+asyncpg==0.31.0
+fastapi==0.124.4
+matplotlib==3.10.8
+numpy==2.3.5
+pydantic==2.12.5
+uvicorn==0.38.0
